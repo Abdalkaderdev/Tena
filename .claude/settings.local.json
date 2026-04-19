@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Users/max/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.7/skills/brainstorming/scripts/start-server.sh *)",
+      "WebFetch(domain:temarshallauthor.com)",
+      "Bash(mkdir -p \"C:/Users/max/godfocus-app/tenalemarshall/assets/images\")",
+      "Bash(cp \"C:/Users/max/Downloads/270354206_654457998911121_1867201427714138374_n.jpg\" \"C:/Users/max/godfocus-app/tenalemarshall/assets/images/tena-portrait.jpg\")",
+      "WebFetch(domain:www.instagram.com)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s -o /dev/null -w '%{http_code}' http://localhost:3000__TRACKED_VAR__)",
+      "Bash(taskkill *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "code-review-graph"
+  ]
+}
